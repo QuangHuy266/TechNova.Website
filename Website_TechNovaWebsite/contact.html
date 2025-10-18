@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>TechNova Innovations — Contact</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <header class="header"><div class="container top"><div class="brand"><div class="logo-shape">T</div> TechNova Innovations</div>
+  <nav class="nav"><a href="index.html">Home</a><a href="about.html">About</a><a href="company.html">Company</a><a href="services.html">Services</a><a href="resources.html">Resources</a><a href="careers.html">Career</a><a href="contact.html" class="active">Contact</a></nav></div></header>
+
+  <main class="container">
+    <h1>Contact / Enquiry</h1>
+    <p>This page provides an inquiry form for visitors to find out more about the company. Get in touch to learn how our AI, cloud, and IoT solutions can elevate your business. Fill out the form below for a quick response.</p>
+    <p>Include information on how to apply and what to expect during the hiring process (for career inquiries).</p>
+    <form id="enquiryForm">
+      <label for="fullName">Full Name</label>
+      <input id="fullName" type="text" placeholder="Enter Your Name" required>
+
+      <label for="Email">Email</label>
+      <input id="Email" type="text" placeholder="abc@gmail.com" required>
+
+      <label for="contactNumber">Contact Number</label>
+      <input id="contactNumber" type="tel" placeholder="+8xxxxxxxx" required>
+
+      <label for="category">Category of Enquiry</label>
+      <select id="category" required>
+        <option value="">Select Your Interested Category</option>
+        <option value="products">Products Detail</option>
+        <option value="services">Services</option>
+      </select>
+
+      <label>Preferred Contact Method</label>
+      <div style="display:flex;gap:10px;margin-bottom:10px">
+        <input type="radio" id="email" name="contactMethod" value="Email" required>
+        <label for="email">Email</label>
+        <input type="radio" id="phone" name="contactMethod" value="Phone">
+        <label for="phone">Phone</label>
+        <input type="radio" id="inPerson" name="contactMethod" value="In-Person">
+        <label for="inPerson">In-Person</label>
+      </div>
+
+      <label for="message">Leave Your Message</label>
+      <textarea id="message" placeholder="Type here...." required></textarea>
+
+      <div class="form-actions">
+        <button type="submit" class="btn primary btn-full">SUBMIT</button>
+        <button type="reset" class="btn btn-full">CANCEL</button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="footer"><div class="container"><p>Contact: huyglpt@gmail.com • +878-8282-432</p></div></footer>
+</body>
+</html>
